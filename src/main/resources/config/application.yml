@@ -89,6 +89,7 @@ spring:
     thymeleaf:
         mode: HTML
     liquibase:
+        change-log: classpath:config/liquibase/master.xml
         default-schema: XM
     # Kafka connection by environment variables, PLAINTEXT when not set: https://github.com/xm-online/xm-ms-template/blob/main/README.md#kafka-connection
 
